@@ -1,0 +1,1 @@
+{"flags":[{"key":"PaymentDeleteAll","default":true,"productionDefault":true,"rolloutPercentage":150,"targets":["alice@gmail.com"],"status":"enabled"},{"key":"old.flag","owner":"core","default":true,"createdAt":"2025-01-01","expiresAt":"2025-06-01","status":"launched"},{"key":"old.flag","team":"core","rolloutPercentage":100}]}
